@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Amar Voice Assistant"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Stopped"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/toggleServiceBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Background Assistant"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/enableAccessibilityBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable Lock Screen Control (Accessibility)"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/batteryOptBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Disable Battery Optimization"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:id="@+id/lastCommandText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Last command: None"
+        android:textSize="14sp"
+        android:layout_marginTop="24dp"
+        android:padding="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Supported Commands (say wake word first):\n\nWake word: &quot;Hey Assistant&quot; / &quot;Hello Phone&quot;\n\n• Find phone: &quot;Amar phone koi&quot; / &quot;Where are you&quot;\n• Lock phone: &quot;Lock phone&quot; / &quot;Lock koro&quot;\n• Open app: &quot;Open YouTube&quot; / &quot;WhatsApp kholo&quot;\n• Torch: &quot;Flash on&quot; / &quot;Flash off&quot;\n• Battery: &quot;Battery koto&quot;\n• Time: &quot;Time koto&quot;"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

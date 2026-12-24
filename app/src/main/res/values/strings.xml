@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amar Voice Assistant</string>
+    <string name="accessibility_service_description">Allows voice commands to lock the screen, go home, and navigate hands-free.</string>
+</resources>
